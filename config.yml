@@ -1,0 +1,9 @@
+flight:
+  enabled: true
+  bypass-permission: "vexoraac.bypass.flight"
+  alert-staff: true
+
+alerts:
+  prefix: "&8[&5VexoraAC&8] "
+  flight: "&c{player} izinsiz uçuş açmaya çalıştı; engellendi."
+  reload: "&aAyarlar yenilendi."

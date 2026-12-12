@@ -1,0 +1,17 @@
+name: VexoraAC
+version: 1.0.0
+main: net.vexora.ac.VexoraAC
+api-version: '1.21'
+description: Basic server-side movement protection and staff alerts.
+commands:
+  vexoraac:
+    description: VexoraAC administration
+    usage: /vexoraac reload
+    permission: vexoraac.admin
+permissions:
+  vexoraac.admin:
+    default: op
+  vexoraac.alerts:
+    default: op
+  vexoraac.bypass.flight:
+    default: false
